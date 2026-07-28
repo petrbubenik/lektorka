@@ -71,12 +71,10 @@
 	label {
 		color: _palette(fg-bold);
 		display: block;
-		font-size: 0.8rem;
-		font-weight: _font(weight);
-		letter-spacing: _font(letter-spacing);
+		font-size: 0.85rem;
+		font-weight: _font(weight-bold);
 		line-height: 1.5;
 		margin: 0 0 (_size(element-margin) * 0.5) 0;
-		text-transform: uppercase;
 	}
 
 	input[type="text"],
@@ -107,8 +105,8 @@
 
 		&:focus {
 			background: _palette(border-bg);
-			border-color: _palette(fg-bold);
-			box-shadow: 0 0 0 _size(border-width) _palette(fg-bold);
+			border-color: _palette(accent);
+			box-shadow: 0 0 0 _size(border-width) _palette(accent);
 		}
 	}
 
@@ -194,9 +192,9 @@
 
 		&:checked + label {
 			&:before {
-				background: _palette(fg-bold) !important;
-				border-color: _palette(fg-bold) !important;
-				color: _palette(bg);
+				background: _palette(accent) !important;
+				border-color: _palette(accent) !important;
+				color: #fff;
 				content: '\f00c';
 			}
 		}
@@ -204,8 +202,8 @@
 		&:focus + label {
 			&:before {
 				background: _palette(border-bg);
-				border-color: _palette(fg-bold);
-				box-shadow: 0 0 0 _size(border-width) _palette(fg-bold);
+				border-color: _palette(accent);
+				box-shadow: 0 0 0 _size(border-width) _palette(accent);
 			}
 		}
 	}

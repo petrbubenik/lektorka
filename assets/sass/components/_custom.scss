@@ -1,0 +1,75 @@
+///
+/// Site-specific additions (not part of the original Dimension template)
+///
+
+/* Call to action */
+
+	.cta {
+		text-align: center;
+	}
+
+	.action-button {
+		@include vendor('appearance', 'none');
+		@include vendor('transition', 'background-color #{_duration(transition)} ease-in-out, color #{_duration(transition)} ease-in-out');
+		display: inline-block;
+		margin: 0 auto (_size(element-margin) * 0.75) auto;
+		padding: 0.85rem 1.75rem;
+		border: 0;
+		border-radius: _size(border-radius);
+		background: _palette(accent);
+		color: #fff;
+		text-align: center;
+		text-decoration: none;
+		font-size: 0.95rem;
+		font-weight: _font(weight-bold);
+		cursor: pointer;
+
+		&:hover,
+		&:focus {
+			background: _palette(accent-bold);
+			color: #fff;
+			outline: none;
+		}
+	}
+
+/* Reference logos */
+
+	.ref-list {
+		@include vendor('display', 'flex');
+		@include vendor('align-items', 'center');
+		@include vendor('justify-content', 'center');
+		flex-wrap: wrap;
+		list-style-type: none;
+		padding-left: 0;
+	}
+
+	.ref-item {
+		@include vendor('display', 'flex');
+		@include vendor('align-items', 'center');
+		@include vendor('justify-content', 'center');
+		flex-shrink: 0;
+		width: 150px;
+		height: 100px;
+		margin: 10px 30px;
+		opacity: 0.85;
+		@include vendor('transition', 'opacity #{_duration(transition)} ease-in-out');
+
+		&:hover {
+			opacity: 1;
+		}
+	}
+
+	.home-ref-image {
+		max-width: 100%;
+		max-height: 60px;
+	}
+
+/* Utility */
+
+	.is-hidden {
+		opacity: 0;
+	}
+
+	.is-visible {
+		opacity: 1;
+	}

@@ -13,7 +13,7 @@
 
 // Size.
 	$size: (
-		border-radius:				4px,
+		border-radius:				8px,
 		border-width:				1px,
 		element-height:				2.75rem,
 		element-margin:				2rem
@@ -22,22 +22,25 @@
 // Font.
 	$font: (
 		family:						('Source Sans Pro', sans-serif),
+		family-heading:				('Fraunces', serif),
 		family-fixed:				('Courier New', monospace),
-		weight:						300,
+		weight:						400,
 		weight-bold:				600,
-		letter-spacing:				0.2rem,
-		letter-spacing-heading:		0.5rem
+		letter-spacing:				0rem,
+		letter-spacing-heading:		0rem
 	);
 
 // Palette.
 	$palette: (
-		bg:							#1b1f22,
-		bg-alt:						#000000,
-		bg-overlay:					rgba(19,21,25,0.5),
-		fg:							#ffffff,
-		fg-bold:					#ffffff,
-		fg-light:					rgba(255,255,255,0.5),
-		border:						#ffffff,
-		border-bg:					rgba(255,255,255,0.075),
-		border-bg-alt:				rgba(255,255,255,0.175)
+		bg:							#faf6f0,
+		bg-alt:						#f2ece1,
+		bg-overlay:					rgba(250,246,240,0.9),
+		fg:							#2b2621,
+		fg-bold:					#1f1b17,
+		fg-light:					rgba(43,38,33,0.55),
+		border:						rgba(43,38,33,0.15),
+		border-bg:					rgba(43,38,33,0.04),
+		border-bg-alt:				rgba(43,38,33,0.08),
+		accent:						#d97757,
+		accent-bold:				#c1633f
 	);
